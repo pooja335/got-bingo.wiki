@@ -1,5 +1,4 @@
-- make `baseCharacters` and `optionalCharacters` not part of state in `CreateBoardForm`
-- make characters use the shape everywhere, instead of strings
+- make `baseCharacters` and `optionalCharacters` not part of state in `CreateBoardForm` - try using hooks and suspense API
 - fix function types of `any`
 - make setup script work
 - figure out firebase api key rules
